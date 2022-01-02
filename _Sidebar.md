@@ -1,3 +1,3 @@
 # Sidebar
-1. [Java](github.com/nianancheva-softuni/java)
+1. [Java](Java)
 2. Others soon
