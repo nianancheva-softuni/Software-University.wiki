@@ -1,2 +1,2 @@
 # Java
-### [Java repository](github.com/nianancheva-softuni/java)
+### [Java repository](https://github.com/nianancheva-softuni/javas.git)
